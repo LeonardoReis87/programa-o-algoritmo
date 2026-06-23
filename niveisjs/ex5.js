@@ -1,0 +1,1 @@
+const elevarAoQuadrado = x => x * x;
